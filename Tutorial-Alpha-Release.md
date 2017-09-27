@@ -39,7 +39,7 @@ To demonstrate how to use and operate our tools, we use an example experiment th
 
 The user should note the following setup requirements prior to proceeding with this tutorial:  
  
-* Create an account on the _Emulab_ cloud infrastructure at [emulab.net](www.emulab.net) under the "Infosphere" group / project  
+* Create an account on the _Emulab_ cloud infrastructure at <www.emulab.net> under the "Infosphere" group / project  
 * Next, create a public SSH RSA key by doing the following on your local 'nix machine under a _bash_ shell:
 * cd ~/.ssh
 * `ls -la` See if there's a "id_rsa.pub" file in the directory. If this file exists, skip the next step
