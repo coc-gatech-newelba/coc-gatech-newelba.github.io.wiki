@@ -39,7 +39,11 @@ To demonstrate how to use and operate our tools, we use an example experiment th
 
 The user should note the following setup requirements prior to proceeding with this tutorial:  
  
-* Create an account on the _Emulab_ cloud infrastructure at [emulab.net](http://emulab.net) under the "Infosphere" group / project  
+* Create an account on the _Emulab_ cloud infrastructure at [emulab.net](http://emulab.net) under the "Infosphere" group / project    
+	* Register for an account at the provided link. 
+	* Two Important Notes for Requesting an Account:  
+		* Use "Infosphere" as the group name 
+		* Be sure to select ***bash*** as your default shell in your User Profile screen! If you forget, this can be set after logging into _emulab_ and clicking the "Edit Profile" link.  
 * Next, create a public SSH RSA key by doing the following on your local 'nix machine under a _bash_ shell:
 * cd ~/.ssh
 * `ls -la` See if there's a "id_rsa.pub" file in the directory. If this file exists, skip the next step
@@ -95,11 +99,7 @@ To increase the efficiency and speed of cloud-based systems research, we rely on
 
 #### Step 1: Create experiment on Emulab cluster  
 
-* Log into _emulab.net_  using your account.  
-	* If you do not have an account, you can register for one at the provided links. 
-	* Two Important Notes for Requesting an Account:  
-		* Use "Infosphere" as the group name 
-		* Be sure to select ***bash*** as your default shell in your User Profile screen! If you forget, this can be set after logging into _emulab_ and clicking the "Edit Profile" link.  
+
 * Create a new experiment on Emulab by selecting "*Create new experiment*" from the left-hand menu  
 * Fill out the the form accordingly. 
 	* Make note of the _Experiment Name_ you provide; this value will be needed later to generate the experiment's artifacts  
