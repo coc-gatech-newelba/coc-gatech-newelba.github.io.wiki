@@ -44,10 +44,12 @@ The user should note the following setup requirements prior to proceeding with t
 	* Two Important Notes for Requesting an Account:  
 		* Use "Infosphere" as the group name 
 		* Be sure to select ***bash*** as your default shell in your User Profile screen! If you forget, this can be set after logging into _emulab_ and clicking the "Edit Profile" link.  
-* Next, create a public SSH RSA key by doing the following on your local 'nix machine under a _bash_ shell:  
-    * cd ~/.ssh
-    * `ls -la` See if there's a "id_rsa.pub" file in the directory. If this file exists, skip the next step
-    * `ssh-keygen -t rsa`
+* Next, create a public RSA (SSH) key by doing the following on your local 'nix machine under a _bash_ shell:  
+	First, see if there's a "id_rsa.pub" file in your `$HOME\.ssh` directory. If this file exists, skip the following:  
+
+		cd ~/.ssh
+		ssh-keygen -t rsa
+
 * Log back into [emulab.net](http://emulab.net). Click "My Account" and click "Edit SSH keys." Use the link/button to upload your id_rsa.pub file in `~/.ssh`
 * Create a directory on Emulab's file share, _users.emulab.net_, by executing the following commands, substituting &lt;username> for the user's _Emulab_ account username:  
 
