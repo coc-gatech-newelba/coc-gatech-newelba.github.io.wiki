@@ -45,7 +45,8 @@ The user should note the following setup requirements prior to proceeding with t
 		* Use "Infosphere" as the group name 
 		* Be sure to select ***bash*** as your default shell in your User Profile screen! If you forget, this can be set after logging into _emulab_ and clicking the "Edit Profile" link.  
 * Next, create a public RSA (SSH) key by doing the following on your local 'nix machine under a _bash_ shell:  
-	First, see if there's a "id_rsa.pub" file in your `$HOME\.ssh` directory. If this file exists, skip the following:  
+
+	Before proceeding, see if there's a "id_rsa.pub" file in your `$HOME\.ssh` directory. If this file exists, skip the following:  
 
 		cd ~/.ssh
 		ssh-keygen -t rsa
