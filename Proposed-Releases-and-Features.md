@@ -1,0 +1,3 @@
+## We will have multiple product versions and each version will have its own set of releases.
+
+The versions of our tools will build on each other; however, they will be independent, i.e. we will not provide an upgrade path to move from one version to another. Releases within a version will not introduce "breaks," i.e. the basic environment and architecture of the tools are guaranteed across releases.
