@@ -109,7 +109,7 @@ To increase the efficiency and speed of cloud-based systems research, we rely on
 	* *Experiment Name* Naming Convention: use lowercase letters and/or numbers in the name, no spaces or special characters, including underscore ("\_")  
 * This form also asks you to provide an _.NSFile_  
 	* This input file specifies the network topology, machine types and OS images for the experiment  
-	* Note: a sample file is provided in our Github repo and one appears in [*Appendix D*](#AppendixD).  
+	* Note: a sample file appears in [*Appendix D*](#AppendixD).  
 * For this example, the _.NSFile_ needs to include 10 nodes, corresponding to: 1 Control node, 1 Benchmark node, 4 Client node, 1 HTTPD node, 1 Tomcat node, 1 C-JDBC node, and 1 MySQL node.  
 
 Comment: In this example, all of the nodes are on one local area network (LAN). This can be changed by including more LAN's in the specification and connecting the desired nodes to a particular LAN.  The _Emulab_ tutorial at the following location, <https://wiki.emulab.net/wiki/Tutorial>, describes this and other _.NSFile_ parameters in more detail.  
@@ -398,19 +398,19 @@ Sample NSFile for describing a topology with the following:
 		
 		set node7 [$ns node]
 		tb-set-node-os $node7 FC15RubOral
-		tb-set-hardware $node7 d710
+		tb-set-hardware $node7 pc3000
 
 		set node8 [$ns node]
 		tb-set-node-os $node8 FC15RubOral
-		tb-set-hardware $node8 d710
+		tb-set-hardware $node8 pc3000
 
 		set node9 [$ns node]
 		tb-set-node-os $node9 FC15RubOral
-		tb-set-hardware $node9 d710
+		tb-set-hardware $node9 pc3000
 
 		set node10 [$ns node]
 		tb-set-node-os $node10 FC15RubOral
-		tb-set-hardware $node10 d710
+		tb-set-hardware $node10 pc3000
 
 		set lan1 [$ns make-lan "$node1 $node2 $node3 $node4 $node5 $node6 $node7" 100Mb 0ms]
 		set lan2 [$ns make-lan "$node7 $node8 $node9" 100Mb 0ms]
