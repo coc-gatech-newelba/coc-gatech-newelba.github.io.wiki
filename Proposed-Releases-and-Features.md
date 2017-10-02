@@ -2,18 +2,41 @@
 
 The versions of our tools will build on each other; however, they will be independent, i.e. we will not provide an upgrade path to move from one version to another. Releases within a version will not introduce "breaks," i.e. the basic environment and architecture of the tools are guaranteed across releases.
 
+**Alpha 0.5**  
 
-| feature | pre-Alpha / alpha | beta |  
-| ----- | :-----: | ----- |  
-| experiment generation | XLST templates + code generator | WEDFlow |  
-| cloud support | emulab / cmu | NSF Cloud |  
-| mScope monitors | event (Rubbos); collectl, sar, iostat | event (Hadoop) |  
-| automated parsing | component (events), resource (hw) data  | os process, locks data |
-| data tranformation | core analysis entities | DSL |  
-| data analysis | visual identification | millianalyst (automated) |  
-| misc. | config. verification | NSF Cloud |  
+| __component__ | __description__ |
+| --- | --- |
+| | |
+| experiment generation | XLST templates + code generator |  
+| cloud support | emulab / cmu |  
+| mScope monitors | event (Rubbos); collectl, sar, iostat |  
+| automated parsing | component (events), resource (hw) data |  
+| data tranformation | core analysis entities |  
+| data analysis | visual identification |  
+| misc. | config. verification |  
+
+alpha 0.5  
+
+* restriction: 1 mysql node  
+* put request-level processing into parsing pipeline  
+* put dst, servicetime parser into parsing pipeline  
+* have millianalyst interpret data, no queue length  
 
 
+**Alpha 1.0**  
+
+| __component__ | __description__ |
+| --- | --- |
+| | |
+| experiment generation | XLST templates + code generator |  
+| cloud support | emulab / cmu |  
+| benchmark | RUBBoS |
+| mScope monitors | event ; collectl, sar, iostat |  
+| automated parsing | component (events), resource (hw) data |  
+| data tranformation | core analysis entities |  
+| data analysis | visual identification |  
+| misc. | config. verification |  
+ 
 alpha 1.0  
 
 * supports multiple mysql nodes  
@@ -22,12 +45,18 @@ alpha 1.0
 * handle mysql audit log in RequestSeparator processor  
 
 
-alpha 0.5  
+**Beta 1.0**  
 
-* restriction: 1 mysql node  
-* put request-level processing into parsing pipeline  
-* put dst, servicetime parser into parsing pipeline  
-* have millianalyst interpret data, no queue length  
+| __component__ | __description__ |
+| --- | --- |
+| | |
+| experiment generation | WEDFlow |  
+| cloud support | NSF Cloud |  
+| mScope monitors | event (Hadoop) |  
+| automated parsing | os process, locks data |
+| data tranformation | DSL |  
+| data analysis | millianalyst (automated) |  
+| misc. | NSF Cloud | 
 
 
 **defintion of beta**  
