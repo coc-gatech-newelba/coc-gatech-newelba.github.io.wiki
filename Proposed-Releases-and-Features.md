@@ -9,18 +9,14 @@ The versions of our tools will build on each other; however, they will be indepe
 | | |
 | experiment generation | XLST templates + code generator |  
 | cloud support | emulab / cmu |  
+| benchmark | RUBBoS |  
 | mScope monitors | event (Rubbos); collectl, sar, iostat |  
-| automated parsing | component (events), resource (hw) data |  
-| data tranformation | core analysis entities |  
-| data analysis | visual identification |  
+| entities | request events (components), resource (hw) data |  
+| parsers | component, request-level (RequestSeparator), service_time, downstream_aggregation |
+| data transformation | core analysis entities (Point-in-Time Response Time; Downstream Service Time; Resource Measures) |  
+| data analysis | millianalyst v0.1 |  
 | misc. | config. verification |  
-
-alpha 0.5  
-
-* restriction: 1 mysql node  
-* put request-level processing into parsing pipeline  
-* put dst, servicetime parser into parsing pipeline  
-* have millianalyst interpret data, no queue length  
+| limitations | 1 mysql node |  
 
 
 **Alpha 1.0**  
@@ -28,20 +24,21 @@ alpha 0.5
 | __component__ | __description__ |
 | --- | --- |
 | | |
-| experiment generation | XLST templates + code generator |  
-| cloud support | emulab / cmu |  
-| benchmark | RUBBoS |
-| mScope monitors | event ; collectl, sar, iostat |  
-| automated parsing | component (events), resource (hw) data |  
-| data tranformation | core analysis entities |  
-| data analysis | visual identification |  
-| misc. | config. verification |  
+| experiment generation |  |  
+| cloud support |  |  
+| benchmark |  |
+| mScope monitors | database-level request events |  
+| entities |  |  
+| parsers | audit_log processor; RequestSeparator to handle database events |
+| data transformation |  |  
+| data analysis | millianalyst v0.2 (include queuelength) |  
+| misc. |  |  
+| limitations |  |
  
 alpha 1.0  
 
 * supports multiple mysql nodes  
 * database-level request processing (see 8/22/2017 note)  
-* include queue length in millianalyst  
 * handle mysql audit log in RequestSeparator processor  
 
 
