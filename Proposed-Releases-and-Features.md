@@ -14,6 +14,21 @@ The versions of our tools will build on each other; however, they will be indepe
 | misc. | config. verification | NSF Cloud |  
 
 
+alpha 1.0  
+
+* supports multiple mysql nodes  
+* database-level request processing (see 8/22/2017 note)  
+* include queue length in millianalyst  
+* handle mysql audit log in RequestSeparator processor  
+
+
+alpha 0.5  
+
+* restriction: 1 mysql node  
+* put request-level processing into parsing pipeline  
+* put dst, servicetime parser into parsing pipeline  
+* have millianalyst interpret data, no queue length  
+
 
 **defintion of beta**  
 
