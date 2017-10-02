@@ -3,6 +3,16 @@
 The versions of our tools will build on each other; however, they will be independent, i.e. we will not provide an upgrade path to move from one version to another. Releases within a version will not introduce "breaks," i.e. the basic environment and architecture of the tools are guaranteed across releases.
 
 
+| feature | pre-Alpha / alpha | beta |  
+| ----- | :-----: | ----- |  
+| experiment generation | XLST templates + code generator | WEDFlow |  
+| cloud support | emulab / cmu | NSF Cloud |  
+| mScope monitors | event (Rubbos); collectl, sar, iostat | event (Hadoop) |  
+| automated parsing | component (events), resource (hw) data  | os process, locks data |
+| data tranformation | core analysis entities | DSL |  
+| data analysis | visual identification | millianalyst (automated) |  
+| misc. | config. verification | NSF Cloud |  
+
 
 
 **defintion of beta**  
