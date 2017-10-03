@@ -2,6 +2,8 @@
 
 The versions of our tools will build on each other; however, they will be independent, i.e. we will not provide an upgrade path to move from one version to another. Releases within a version will not introduce "breaks," i.e. the basic environment and architecture of the tools are guaranteed across releases.
 
+<br>
+
 **Alpha 0.5**  
 
 | __component__ | __description__ |
@@ -18,6 +20,7 @@ The versions of our tools will build on each other; however, they will be indepe
 | limitations | single mysql node |  
 | OS | FC15RubOral (image) |
 
+<br>
 
 **Alpha 1.0**  
 
@@ -39,6 +42,7 @@ Release Notes:
 | misc. |  |  
 | limitations |  |
 
+<br>
 
 **Beta 1.0**  
 
@@ -55,6 +59,8 @@ Release Notes:
 | data analysis | millianalyst (automated) |  
 | misc. | NSF Cloud |  
 | limitations | |  
+
+<br>
 
 **defintion of beta**  
 
