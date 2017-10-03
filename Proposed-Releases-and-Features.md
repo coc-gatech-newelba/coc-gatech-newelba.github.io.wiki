@@ -46,51 +46,19 @@ Release Notes:
 
 **Beta 1.0**  
 
-| __component__ | __description__ |
-| --- | --- |
-| | |
+| __component__ | __description__ |  
+| --- | --- |  
+| parameter | mscope_parameter |  
+| template | asynchronous templates (nginx, tomcat, jdbc), Docker |  
 | experiment generation | WEDFlow |  
-| cloud support | NSF Cloud |  
-| benchmark | |  
-| mScope monitors | event (Hadoop) |  
-| entities | |  
-| parsers | os process, locks data |
+| cloud support | NSF Cloud, Chameleon, local/standalone |  
+| benchmark | hadoop, storm, django OSS |  
+| mScope monitors | event (Hadoop), perf/o-profile, lockstat, nginx, aspect-based |  
+| entities | OS process, locks |  
+| parsers | proc_parser, lockstat_parser |
 | data tranformation | DSL |  
 | data analysis | millianalyst (automated) |  
 | misc. | NSF Cloud |  
-| limitations | |  
-
+| limitations |  |  
+| other | dependency verification, causal path joining across logs |
 <br>
-
-**defintion of beta**  
-
-these are additive requirements, i.e. in addition to *alpha*  
-
-* which benchmarks?  
-	* mapreduce?  
-	* other n-tier?  
-* what cloud environments?  
-	* NSF Cloud  
-	* Chameleon  
-	* Docker  
-	* supporting elba cluster, i.e. a standalone, local, physical cluster   
-* parsers and how? what formats?  
-	* lockstat - lock resource monitoring  
-	* perf  
-	* lock event monitoring  
-* data warehouse or not? multi-experiment scope or one-experiment scope?  
-	* TBD  
-* ancillary scripts  
-	* dependency verification can be included in beta  
-	* check_dependencies parameter  
-* parameters - make templates even more portable  
-	* mscope parameter  
-	* auxillary software parameter  
-* functional features  
-	* create aspects for all components  
-	* incorporating Asynchronous templates; requires supporting additional component software such as:  
-		* nginx  
-		* async tomcat and jdbc connectors  
-	* might need a request “joiner,” i.e. re-creating causal paths across logs  
-	* might need to explore adding an additional layer on top of code pipeline  
-		* adding Docker into the mix creates an exponential growth situation in that each environment now has a “running inside Docker” or not option  
