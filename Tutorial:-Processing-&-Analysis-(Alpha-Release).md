@@ -7,7 +7,10 @@ To build our parsers and data processing pipeline, ensure the following are inst
 * Java 1.6+  
 * python 3.5+  
 
-Note: the 
+There are three steps:  
+1. Building our tools  
+2. Processing an experiment's data  
+3. Analysis 
 
 Prior to processing the experiment data, execute the following preliminary steps:  
 
@@ -19,8 +22,7 @@ To process the raw experiment output, run the following:
 
 * Prior to processing the data, the `/parsers` directory from the remote `git` source code repository needs to be cloned / copied to the location that was noted in the second step of the preliminaries, i.e. the location which contains the unzipped experiment results tarball. The following steps accomplish this task:  
 	* `cd` to the location noted in the second step of the preliminaries from above  
-	* Run `git clone https://github.gatech.edu/jkimball7/NewElba.git` 
-	* Type `cd ./NewElba/alpha/parsers/`  
+	* Type `cd ./alpha/parsers/`  
 	* Run `make`  
 * Finally, run ./process_experiment.sh &lt;path_to_unzipped_directory> where &lt;path_to_unzipped_directory> is the path to the directory containing the unzipped tarball's contents  
 * *Note:* please ensure the experiment tarball, the unzipped tarball contents and our tools source code are all contained in the same directory  
