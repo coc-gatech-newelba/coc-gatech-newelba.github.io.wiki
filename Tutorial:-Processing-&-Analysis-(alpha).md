@@ -7,12 +7,25 @@ To build our parsers and data processing pipeline, ensure the following are inst
 * Java 1.6+  
 * python 3.5+  
 
-There are three steps:  
+There are three steps in order to use our tools to process your experiment's data:  
+
 1. Building our tools  
 2. Processing an experiment's data  
 3. Analysis 
 
+### Building our tools
+
+To build our tools, navigate to the location of the cloned repository. Execute the following:
+
+	chmod 755 build.sh
+	./build.sh <path_of_cloned_repo> <path_to_jdk>
+	source ~/.bashrc
+	cd $DATATOOLS
+	make all
+
 Prior to processing the experiment data, execute the following preliminary steps:  
+
+
 
 * Logon to /proj/Infosphere/&lt;username>/rubbos/results  
 * `scp` the experiment tarball file to a location of your choosing. Make note of this location as it will be referenced when the data is processed  
