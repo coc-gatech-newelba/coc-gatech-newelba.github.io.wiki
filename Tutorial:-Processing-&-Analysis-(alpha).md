@@ -50,8 +50,10 @@ To make our running example's experiment data available, execute the following s
 
 >Note: please ensure the built / compiled data processing tools can access the location of the unzipped tarball's contents  
 
+<br>
 **Note: The automated analysis tools are only available in releases *alpha 0.5* and later**
 
+<br>
 ### Automated Data Analysis Initialization
 
 Our automated analysis tools get built along with our other data processing tools. Moreover, the final outputs of our pipeline are the inputs for our analysis tools.  These "standard" inputs are:  
