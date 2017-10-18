@@ -6,7 +6,7 @@ The following compilers / interpreters need to be available/accessible from our 
 * Java 1.6+  
 * python 3.5+  
 
->Note: while our build system attempts to recover if these dependencies are absent, we do not guarantee the completeness or correctness of this recovery. As such, we strongly suggest only building our tools in environments where these dependencies are respected. One such place is the _**FC15RubOral**_ image, available in the supported cloud infrastructures like _**emulab**_. Please see [Appendix](#Appendix) for more details.  
+>Note: while our build system attempts to recover if these dependencies are absent, we do not guarantee the completeness or correctness of this recovery. As such, we strongly suggest only building our tools in environments where these dependencies are respected. One such place is the _**FC15RubOral**_ image, available in the supported cloud infrastructures like _**emulab**_. Please see [Appendix](#AppendixA) for more details.  
 
 ### Overview  
 
@@ -71,10 +71,8 @@ Continuing with our example, we run our automated analysis tools on the processe
 	cd $DATATOOLS_HOME/millianalyst  
 	./millianalyst/driver.py $DATA_TARGET  
 
-
-#### Appendix  
-
-##### Tested Environments  
+<a name="AppendixA"></a>
+#### Appendix: Tested Environments  
 
 Currently, we have tested our build and execution on the following environments:  
 
