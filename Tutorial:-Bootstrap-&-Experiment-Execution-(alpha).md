@@ -38,7 +38,7 @@ To demonstrate how to use and operate our tools, we use an example experiment th
 ##### Initial Setup
 
 The user should note the following setup requirements prior to proceeding with this tutorial:  
- 
+
 * Create an account on the _Emulab_ cloud infrastructure at [emulab.net](http://emulab.net) under the "Infosphere" group / project    
 	* Register for an account at the provided link. 
 	* Two Important Notes for Requesting an Account:  
@@ -105,8 +105,8 @@ To increase the efficiency and speed of cloud-based systems research, we rely on
 
 * Create a new experiment on Emulab by selecting "*Create new experiment*" from the left-hand menu  
 * Fill out the the form accordingly. 
-	* Make note of the _Experiment Name_ you provide; this value will be needed later to generate the experiment's artifacts  
-	* *Experiment Name* Naming Convention: use lowercase letters and/or numbers in the name, no spaces or special characters, including underscore ("\_")  
+	* Make note of the _**Experiment Name**_ you provide; this value will be needed later to generate the experiment's artifacts  
+	* _Naming Convention_ for _**Experiment Name**_ : use lowercase letters and/or numbers in the name, no spaces or special characters, including underscore ("\_")  
 * This form also asks you to provide an _.NSFile_  
 	* This input file specifies the network topology, machine types and OS images for the experiment  
 	* Note: a sample file appears in [*Appendix D*](#AppendixD).  
@@ -136,7 +136,7 @@ To begin, perform the following commands:
 Several default parameters need to be changed to execute our example:
 
 * *EMULAB_EXPERIMENT_NAME*  
-Complete this value using the _Experiment Name_ value from Step 1 using the following format: *_Experiment Name_.infosphere.emulab.net*.  
+Complete this value using the _Experiment Name_ value from [Step 1](#Step1) using the following format: *_Experiment Name_.infosphere.emulab.net*.  
 >For example, if the supplied value during Step 1 was *jkimball1112*, then the value for this parameter would be: *jkimball1112.infosphere.emulab.net*  
 
 		<param name="EMULAB_EXPERIMENT_NAME" value="VALUE_FROM_STEP1"/>  
@@ -144,7 +144,7 @@ Complete this value using the _Experiment Name_ value from Step 1 using the foll
 * Output Directories  
 
 	* The following group of parameters direct where the experiment's scripts and output are copied.  
-	* Complete these by providing the _Experiment Name_ value from Step 1 and your Emulab account *username*  
+	* Complete these by providing the _Experiment Name_ value from [Step 1](#Step1) and your Emulab account *username*  
 
 			<param name="WORK_HOME" value="/proj/Infosphere/<username>/rubbos/rubbos_yasu"/>
 			<param name="OUTPUT_HOME" value="/proj/Infosphere/<username>/rubbos/ rubbos_yasu/<experiment_name>"/>
@@ -179,7 +179,8 @@ _Important Notes_
 
 #### Step 3: Generate Experiment Scripts and Configuration using Experiment XML   
 <br>
-Experimental artifacts like the scripts and software configuration are created dynamically by the code generation pipeline. This pipeline can be executed using the following commands substituting &lt;EMULAB_EXPERIMENT_NAME> and &lt;username> with the values from **Step 2**:  
+Experimental artifacts like the scripts and software configuration are created dynamically by the code generation pipeline. This pipeline can be executed using the following commands, substituting the values for &lt;EMULAB_EXPERIMENT_NAME> and &lt;username> as provided in Step 2:  
+
 
 		ssh node1.<EMULAB_EXPERIMENT_NAME>
 		cd /proj/Infosphere/<username>/common/rubbosMulini6  
@@ -225,10 +226,10 @@ In general, our code generator is orchestrated by way of the `runRubbosExperimen
 <a name="Step4"></a>
 
 #### Step 4: Executing the Experiment on Emulab cluster  
-<br>
-Continuing with our example, perform the following preliminaries and substituting &lt;projectname> for then value provided for the *EMULAB_EXPERIMENT_NAME* parameter in the XML file and &lt;OUTPUT_HOME> for the value provided in Step 2:  
 
-		ssh node1.<projectname>  
+Continuing with our example, perform the following preliminaries by substituting the values for parameters, &lt;EMULAB_EXPERIMENT_NAME> and &lt;OUTPUT_HOME>, as provided in Step 2:  
+
+		ssh node1.<EMULAB_EXPERIMENT_NAME>  
 		cd <OUTPUT_HOME>/scripts  
 
 Finally, the experiment can be run by executing the ‘run.sh’ script with the following command:  
