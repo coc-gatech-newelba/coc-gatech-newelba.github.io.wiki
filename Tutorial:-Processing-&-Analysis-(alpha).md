@@ -43,10 +43,10 @@ Generally, two steps need to be taken to process the experimental data:
 
 To make our running example's experiment data available, execute the following steps, substituting the appropriate values for username, the name of the tarball and the location where the tarball was unpacked:  
 
-	/proj/Infosphere/<username>/rubbos/results  
+	/proj/Infosphere/<username>/results  
 	tar zxvf <name_of_experiment_result_tarball>
 	cd $DATATOOLS_HOME/mScopeParsers
-	./process_experiment.sh <path_to_unzipped_directory>
+	./runparsers.sh <path_to_unzipped_directory>
 
 >Note: please ensure the built / compiled data processing tools can access the location of the unzipped tarball's contents  
 
@@ -65,6 +65,8 @@ Our automated analysis tools get built along with our other data processing tool
 * point-in-time (PiT) response time measurements  
 
 The files containing these data (structures) are located in a directory, which is created during the *build*. This directory can be referenced through an environment variable, **$DATA_TARGET**, which is also created during the *build*. Referencing this variable when invoking our automated analysis tool enables the tool to locate its required inputs (for a given experiment).
+
+_Current *alpha* release does not support this final step._
 
 Continuing with our example, we run our automated analysis tools on the processed data by executing the following:  
 
