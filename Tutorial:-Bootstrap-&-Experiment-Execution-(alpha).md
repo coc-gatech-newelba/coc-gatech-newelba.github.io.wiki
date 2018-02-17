@@ -69,7 +69,6 @@ The user should note the following setup requirements prior to proceeding with t
 		cp -r ./NewElbaAlpha/mScopeEventMonitors /proj/Infosphere/<username>/softwares  
 		cp -r ./NewElbaAlpha/mScopeResourceMonitors /proj/Infosphere/<username>/softwares   
 		cp /proj/Infosphere/shared_software/rubbos_orig_data.tar.gz /proj/Infosphere/<username>/softwares/data  
-		cp -r /proj/Infosphere/shared_software/mysql-5.5*.tar.gz /proj/Infosphere/<username>/softwares  
 
 A screen cast accompanies this tutorial. It should be treated as supplemental to these instructions, not a replacement. The written instructions supercede the video in the event the contain conflicting details. The video be viewed at the following address:  
 
