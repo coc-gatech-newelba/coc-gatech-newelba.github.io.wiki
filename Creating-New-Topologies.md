@@ -12,6 +12,4 @@ Experiment XML
 * As mentioned, the \<target\> tags also need to be adjusted. Once again, we recommend simply incrementing the counter "suffix" for each replicated block. In this case, the \<target\> for HTTPD1 has "node7" as its value. So, the three replicas should have "node8", "node9", "node10".  
 * Finally, the "downstream" \<target\> values need to be adjusted. Notice that "node10" used to be assigned to MYSQL1 but now HTTPD4 has assumed that value. As such, the \<target\> tags in the TOMCAT, CJDBC and MYSQL blocks need to be adjusted. We recommend incrementing the counter suffix for each downstream node sequentially. In our example, this means the \<target\> tag value for TOMCAT1 would be "node11" since HTTPD4 was "node10".  
 
-**_Note_**: OUTPUT_HOME should be changed to account for this new topology; however, the same convention should still be used. This will ensure an entirely new directory for this new topology will be created.  
-
-After making these modifications, you need to re-run the generator by executing the _runRubbosExperiment.sh_  
+**_Note_**: OUTPUT_HOME should be changed to account for this new topology; however, the same convention should still be used. This will ensure an entirely new directory for this new topology will be created. Once you've made this change, immediately apply this _new_ value to the _runRubbosExperiment.sh_ script!  Finally, re-run the generator by executing the _runRubbosExperiment.sh_ with the modified Experiment XML as the input parameter.  
