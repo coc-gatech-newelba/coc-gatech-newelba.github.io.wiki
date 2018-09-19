@@ -147,7 +147,7 @@ Complete this value using the _Experiment Name_ value from [Step 1](#Step1) usin
 	* Complete these by providing the _Experiment Name_ value from [Step 1](#Step1) and your Emulab account *username*  
 
 			<param name="WORK_HOME" value="/proj/Infosphere/<username>/rubbos/rubbos_yasu"/>
-			<param name="OUTPUT_HOME" value="/proj/Infosphere/<username>/rubbos/ rubbos_yasu/<experiment_name>"/>
+			<param name="OUTPUT_HOME" value="/proj/Infosphere/<username>/rubbos/rubbos_yasu/<experiment_name>"/>
 			<param name="RUBBOS_RESULTS_HOST" value="<username>@users.emulab.net"/>
 			<param name="RUBBOS_RESULTS_DIR_BASE" value="/proj/Infosphere/<username>/results"/>
 			<param name="RUBBOS_RESULTS_PARSE" value="VALUE_OF_RUBBOS_RESULTS_DIR_BASE/>  
